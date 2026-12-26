@@ -1,0 +1,11 @@
+{
+ "airplanes": {
+  "id": "airplanes",
+  "name": "Airplanes",
+  "file": "airplanes.wog",
+  "version": 16,
+  "released": "2026-12-26",
+  "needs": 9,
+  "minruntime": 65
+ }
+}

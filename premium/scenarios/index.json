@@ -1,0 +1,53 @@
+{
+ "scenarios": [
+  {
+   "id": "carrier",
+   "name": "USS Gerald R. Ford at Sea",
+   "file": "carrier.wog",
+   "version": 3,
+   "released": "2026-12-26",
+   "minruntime": 60
+  },
+  {
+   "id": "chicago",
+   "name": "Chicago Meigs",
+   "file": "chicago.wog",
+   "version": 4,
+   "released": "2026-12-24",
+   "minruntime": 55,
+   "free": true
+  },
+  {
+   "id": "goldengate",
+   "name": "Golden Gate",
+   "file": "goldengate.wog",
+   "version": 1,
+   "released": "2026-12-25",
+   "minruntime": 64
+  },
+  {
+   "id": "mackinac",
+   "name": "Mackinac Island",
+   "file": "mackinac.wog",
+   "version": 1,
+   "released": "2026-12-25",
+   "minruntime": 64
+  },
+  {
+   "id": "nantucket",
+   "name": "Nantucket",
+   "file": "nantucket.wog",
+   "version": 2,
+   "released": "2026-12-24",
+   "minruntime": 55
+  },
+  {
+   "id": "westchester",
+   "name": "Westchester",
+   "file": "westchester.wog",
+   "version": 1,
+   "released": "2026-12-25",
+   "minruntime": 64
+  }
+ ]
+}
